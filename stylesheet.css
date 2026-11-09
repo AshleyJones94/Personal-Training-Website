@@ -3,13 +3,19 @@
     padding: 0;
 }
 
+/* Colors */
+.color-1 {
+    color: rgba(255, 255, 255, 1);
+}
+
 body {
-    background-color: rgba(50, 50, 50, 1);
+    background-color: rgba(0,0, 0, 1);
     font-family: Arial, Helvetica, sans-serif;
 }
 
 nav {
-    display: block;
+    display: flex;
+    background-color: rgba(0, 0, 0, 1);
 }
 
 nav ul {
@@ -28,5 +34,6 @@ nav ul li a:hover {
 }
 
 .nav-logo {
-    
+    display: block;
+    height: 30vh;
 }
