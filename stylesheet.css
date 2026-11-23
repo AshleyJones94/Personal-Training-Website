@@ -15,7 +15,6 @@ body {
 
 .nav-logo {
     display: block;
-    position: relative;
     height: auto;
     width: 10%;
 }
@@ -23,17 +22,18 @@ body {
 nav {
     display: flex;
     position: relative;
-    border: 2px dashed blue;
+    align-items: center;
+    justify-content: space-between;
 }
 
 nav ul {
     display: flex;
     position: relative;
-    width: 100%;
+    justify-content: space-evenly;
+    width: 50%;
     max-width: 100%;
     gap: 1rem;
     list-style-type: none;
-    border: 2px dashed blue;
 }
 
 nav ul li a {
