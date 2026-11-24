@@ -8,6 +8,11 @@
     color: rgba(255, 255, 255, 1);
 }
 
+/* Text styles */
+.text-sm {
+    font-size: 12px;
+}
+
 /* Buttons */
 .btn {
 
@@ -24,15 +29,23 @@ body {
     height: auto;
     width: 8%;
     padding: 5px;
-    border: 1px solid red;
 }
 
-nav {
+#top-nav {
+    background-color: white;
     display: flex;
-    position: relative;
     align-items: center;
     justify-content: space-between;
-    box-shadow: 0px 0px 10px rgba(0, 0, 0, 1);
+    padding: 0px 20px;
+}
+
+#bottom-nav {
+    background-color: rgba(248, 248, 248, 1);
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 15px 20px;
+    box-shadow: 0px 0px 0px rgba(0, 0, 0, 1);
 }
 
 nav ul {
@@ -43,18 +56,25 @@ nav ul {
     max-width: 100%;
     gap: 1rem;
     list-style-type: none;
-    border: 1px solid red;
+    padding-bottom: 5px;
 }
 
 nav ul li a {
     color: rgba(0, 0, 0, 1);
     text-decoration: none;
     font-weight: bold;
+    padding-bottom: 5px;
+    font-size: 15px;
 }
 
 nav ul li a:hover, nav ul li a.active {
     color: rgba(227, 3, 32, 1);
     font-weight: 600;
-    border-bottom: 1px solid rgba(227, 3, 32, 1);
+    border-bottom: 2px solid rgba(227, 3, 32, 1);
 }
 
+#search-bar {
+    padding: 5px;
+    width: 400px;
+    border: 1px solid rgba(200, 200, 200, 1)
+}
