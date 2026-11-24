@@ -8,6 +8,12 @@
     color: rgba(255, 255, 255, 1);
 }
 
+/* Buttons */
+.btn {
+
+}
+
+
 body {
     background-color: rgba(255,255, 255, 1);
     font-family: Arial, Helvetica, sans-serif;
@@ -16,7 +22,9 @@ body {
 .nav-logo {
     display: block;
     height: auto;
-    width: 10%;
+    width: 8%;
+    padding: 5px;
+    border: 1px solid red;
 }
 
 nav {
@@ -24,6 +32,7 @@ nav {
     position: relative;
     align-items: center;
     justify-content: space-between;
+    border: 1px solid red;
 }
 
 nav ul {
@@ -34,14 +43,21 @@ nav ul {
     max-width: 100%;
     gap: 1rem;
     list-style-type: none;
+    border: 1px solid red;
 }
 
 nav ul li a {
     color: rgba(0, 0, 0, 1);
     text-decoration: none;
+    font-weight: bold;
 }
 
 nav ul li a:hover {
     color: #e30320;
     font-weight: 600;
+    border-bottom: 1px solid #e30320;
+}
+
+nav ul li a:active {
+    text-decoration: underline;
 }
