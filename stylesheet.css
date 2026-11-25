@@ -11,8 +11,9 @@
 .fill-light {fill:rgba(255, 255, 255, 1)}
 
 /* Background Colours */
-.bg-primary-red {background-color: rgba(227, 3, 32, 1);}
-.bg-transparent {background-color: transparent}
+.bg--red {background-color: rgba(227, 3, 32, 1);}
+.bg-dark {background-color: rgba(0, 0, 0, 1);}
+.bg-transparent {background-color: transparent;}
 
 /* Text styles */
 h1 {font-size: 3em;font-weight: 1200;line-height: 1em;}
