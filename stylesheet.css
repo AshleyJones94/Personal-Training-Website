@@ -17,6 +17,7 @@
 .bg-transparent {background-color: transparent;}
 
 /* Hover Styles */
+button:hover {background-color: rgba(180, 180, 180, 1);}
 #pages ul a:hover, #legal ul a:hover, #policies ul a:hover {color: rgba(227, 3, 32, 1); border-bottom: 2px solid rgba(227, 3, 32, 1);}
 
 /* Anchor Styles */
@@ -30,6 +31,10 @@ p {font-size: 1.1em;font-weight: 200;letter-spacing: 0em;}
 .text-sm {font-size: 12px;}
 .text-md {font-size: 15px;}
 .font-bold {font-weight: bold;}
+
+/* Alignment */
+.align-center {align-items: center;}
+.text-center {text-align: center;}
 
 /* List Styles */
 .list-none {list-style: none;}
@@ -49,6 +54,8 @@ p {font-size: 1.1em;font-weight: 200;letter-spacing: 0em;}
 .pb-5 {padding-bottom: 5rem;}
 
 /* Margins */
+.mx-auto {margin: 0 auto;}
+.my-auto {margin: auto 0;}
 .ml-1 {margin-left: 1rem;}
 .ml-2 {margin-left: 2rem;}
 .mr-1 {margin-right: 1rem;}
@@ -72,8 +79,10 @@ p {font-size: 1.1em;font-weight: 200;letter-spacing: 0em;}
 /* Borders */
 .border-2 {border: 2px solid rgba(180, 180, 180, 1);}
 .border-t-2 {border-top: 2px solid rgba(180, 180, 180, 1);}
+.border-r-2 {border-right: 2px solid rgba(180, 180, 180, 1);}
 
 /* Displays */
+.grid-3 {display: grid; grid-template-columns: 3fr 3fr 3fr;}
 .grid-4 {display: grid; grid-template-columns: 4fr 4fr 4fr 4fr;}
 .flex {display: flex;}
 
