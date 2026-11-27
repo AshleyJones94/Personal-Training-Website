@@ -500,19 +500,15 @@ body {
 
 /* Contact Form Section */
 
-    #contact-section {
+    #contact-section:before {
         background-color: rgba(0, 0, 0, 1);
     }
 
-    .contact-form-container::before {
-        content: "";
-        position: absolute;
-        top: 0;
-        left: 0;
-        right: 0;
-        bottom: 0;
-        background-color: rgba(0, 0, 0, 1);
-        z-index: 0;
+    #contact-section {
+        background-image: url("./Files/Dumbbells.jpeg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
     }
 
     .contact-form-container {
@@ -521,10 +517,6 @@ body {
         width: auto;
         max-width: auto;
         padding: 40px 30px;
-        background-image: url("./Files/Dumbbells.jpeg");
-        background-position: center;
-        background-repeat: no-repeat;
-        background-size: cover;
     }
 
     .contact-form-container h4, .contact-form-container h2, .contact-form-container p {
@@ -538,6 +530,15 @@ body {
         width: 500px;
         max-width: 100%;
         padding: 40px 30px;
+        border-radius: 10px;
+    }
+
+    #contactme-column h4, #contactme-column h2, #contactme-column p {
+        color: rgba(255, 255, 255, 1);
+    }
+
+    #form-container {
+        background-color: rgba(255, 255, 255, 1);
     }
 
     form {
@@ -558,7 +559,11 @@ body {
         font-weight: 500;
         letter-spacing: 0em;
         font-family: "Nunito Sans", sans-serif;
-        margin-bottom: 20px;
+        margin-bottom: 10px;
+    }
+
+    label span {
+        color: rgba(227, 3, 32, 1);
     }
 
     input {

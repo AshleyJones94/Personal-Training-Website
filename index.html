@@ -312,69 +312,71 @@
 
     <!-- Contact Form Section -->
         <section id="contact-section">
-            <div class="contact-form-text-container">
-                <h4>GET IN TOUCH</h4>
-                <h2>Contact Me</h2>
-                <p>Have a question about personal training, online coaching or how I can help you reach your goals? Send me a message and I'll get back to you as soon as possible.</p>
-            </div>
-
             <div class="contact-form-container">
 
-                <form action="form-handler.php" method="post">
+                <div id="contactme-column" class="contact-form-column">
+                    <h4>GET IN TOUCH</h4>
+                    <h2>Contact Me</h2>
+                    <p>Have a question about personal training, online coaching or how I can help you reach your goals? Send me a message and I'll get back to you as soon as possible.</p>
+                </div>
 
-                    <fieldset>
+                <div id="form-container" class="contact-form-column">
 
-                        <h4>Your details</h4>
+                    <form action="form-handler.php" method="post">
 
-                        <label for="name" name="name" placeholder="name">Full Name</label>
-                        <input type="text" name="name" id="name">
+                        <h3>Send a Message</h3>
 
-                        <label for="email" name="email" placeholder="email address">Email</label>
-                        <input type="text" name="email" id="email">
+                        <fieldset>
 
-                    </fieldset>
+                            <label for="name" name="name" required>Name <span>*</span></label>
+                            <input type="text" name="name" id="name">
 
-                    <fieldset>
+                            <label for="email" name="email" required>Email <span>*</span></label>
+                            <input type="text" name="email" id="email">
 
-                        <h4>Your Message</h4>
+                        </fieldset>
 
-                        <textarea></textarea>
+                        <fieldset>
 
-                    </fieldset>
+                            <label for="message" name="message">Message <span>*</span></label>
+                            <textarea></textarea>
 
-                    <fieldset>
+                        </fieldset>
 
-                        <h4>How did you hear about me?</h4>
+                        <fieldset>
 
-                        <select class="" id="source">
-                            <option>Google</option>
-                            <option>Facebook</option>
-                            <option>Instagram</option>
-                            <option>Friend referral</option>
-                            <option>Returning client</option>
-                            <option>In-person</option>
-                        </select>
+                            <label for="source" name="source">How did you hear about me? <span>*</span></label>
+                            <select class="" id="source">
+                                <option>Google</option>
+                                <option>Facebook</option>
+                                <option>Instagram</option>
+                                <option>Friend referral</option>
+                                <option>Returning client</option>
+                                <option>In-person</option>
+                            </select>
 
-                    </fieldset>
+                        </fieldset>
 
-                    <fieldset>
+                        <fieldset>
 
-                        <h4>Marketing Preferences</h4>
+                            <h4>Marketing Preferences</h4>
 
-                        <label for="subscription">Received free expert advice, nutrition guidance and free content.</label>
-                        <label><input class="" type="button" name="marketing" value="Yes"></label>
-                        <label><input class="" type="button" name="marketing" value="No"></label>
+                            <label for="subscription">Received free expert advice, nutrition guidance and free content.</label>
+                            <label><input class="" type="button" name="marketing" value="Yes"></label>
+                            <label><input class="" type="button" name="marketing" value="No"></label>
 
 
-                    </fieldset>
+                        </fieldset>
 
-                    <fieldset>
+                        <fieldset>
 
-                        <input type='submit' name='submit' id='submit'/>
+                            <input type='submit' name='submit' id='submit'/>
 
-                    </fieldset>
+                        </fieldset>
 
-                </form>
+                    </form>
+                
+                </div>
             
             </div>
 
