@@ -165,7 +165,16 @@ body {
 /* Hero Section */
 
     #hero-section {
-        background-color: rgba(0, 0, 0, 1);
+        display: inline-block;
+        background-image: 
+            linear-gradient(
+                rgba(0, 0, 0, 0.6),
+                rgba(0, 0, 0, 0.6)
+            ),
+            url(./Files/Hero-background.png);
+        background-position: top;
+        background-repeat: no-repeat;
+        background-size: cover;
     }
 
     .hero-container {
@@ -500,15 +509,18 @@ body {
 
 /* Contact Form Section */
 
-    #contact-section:before {
-        background-color: rgba(0, 0, 0, 1);
-    }
-
     #contact-section {
-        background-image: url("./Files/Dumbbells.jpeg");
+        display: inline-block;
+        background-image: 
+            linear-gradient(
+                rgba(0, 0, 0, 0.4),
+                rgba(0, 0, 0, 0.4)
+            ),
+            url("./Files/Dumbbells.jpeg");
         background-position: center;
         background-repeat: no-repeat;
         background-size: cover;
+        width: 100%;
     }
 
     .contact-form-container {
