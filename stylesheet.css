@@ -531,9 +531,38 @@ body {
         padding: 40px 30px;
     }
 
-    .contact-form-container h4, .contact-form-container h2, .contact-form-container p {
+    .contact-form-column-text h4, .contact-form-column-text h2, .contact-form-column-text p {
         display: inline;
         color: rgba(0, 0, 0, 1);
+    }
+
+    .contact-form-column-text {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .contact-form-column-item {
+        display: flex;
+        gap: 20px;
+        margin-bottom: 5px;
+    }
+
+    .contact-services-column {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .contact-services-column h3 {
+        color: rgba(255, 255, 255, 1)
+    }
+
+    .contact-services-icon {
+        height: 60px;
+        width: 60px;
+        padding: 10px;
+        fill: rgba(227, 3, 32, 1);
+        border: 1px solid rgba(220, 220, 220, 1);
+        border-radius: 10px;
     }
 
     .contact-form-column {
