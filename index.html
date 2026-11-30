@@ -331,15 +331,15 @@
                         <div class="contact-form-column-item">
                             <svg class="contact-services-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M128 96C92.7 96 64 124.7 64 160L64 400L128 400L128 160L512 160L512 400L576 400L576 160C576 124.7 547.3 96 512 96L128 96zM19.2 448C8.6 448 0 456.6 0 467.2C0 509.6 34.4 544 76.8 544L563.2 544C605.6 544 640 509.6 640 467.2C640 456.6 631.4 448 620.8 448L19.2 448z"/></svg>
                             <div class="contact-services-column">
-                                <h3>Personal Training</h3>
-                                <p>1-to-1 coaching at a dedicated facility.</p>
+                                <h3>Online Coaching</h3>
+                                <p>Flexible, results-driven coaching anywhere.</p>
                             </div>
                         </div>
                         <div class="contact-form-column-item">
                             <svg class="contact-services-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M115.9 448.9C83.3 408.6 64 358.4 64 304C64 171.5 178.6 64 320 64C461.4 64 576 171.5 576 304C576 436.5 461.4 544 320 544C283.5 544 248.8 536.8 217.4 524L101 573.9C97.3 575.5 93.5 576 89.5 576C75.4 576 64 564.6 64 550.5C64 546.2 65.1 542 67.1 538.3L115.9 448.9zM153.2 418.7C165.4 433.8 167.3 454.8 158 471.9L140 505L198.5 479.9C210.3 474.8 223.7 474.7 235.6 479.6C261.3 490.1 289.8 496 319.9 496C437.7 496 527.9 407.2 527.9 304C527.9 200.8 437.8 112 320 112C202.2 112 112 200.8 112 304C112 346.8 127.1 386.4 153.2 418.7z"/></svg>
                             <div class="contact-services-column">
-                                <h3>Personal Training</h3>
-                                <p>1-to-1 coaching at a dedicated facility.</p>
+                                <h3>General Enquiries</h3>
+                                <p>Questions, advice or more information.</p>
                             </div>
                         </div>
                     </div>
@@ -351,13 +351,17 @@
 
                         <h3>Send a Message</h3>
 
-                        <fieldset>
+                        <fieldset class="grid-field">
 
-                            <label for="name" name="name" required>Name <span>*</span></label>
-                            <input type="text" name="name" id="name">
+                            <div class="flex-field">
+                                <label for="name" name="name" required>Name <span>*</span></label>
+                                <input type="text" name="name" id="name">
+                            </div>
 
-                            <label for="email" name="email" required>Email <span>*</span></label>
-                            <input type="text" name="email" id="email">
+                            <div class="flex-field">
+                                <label for="email" name="email" required>Email <span>*</span></label>
+                                <input type="text" name="email" id="email">
+                            </div>
 
                         </fieldset>
 
@@ -384,12 +388,14 @@
 
                         <fieldset>
 
-                            <h4>Marketing Preferences</h4>
-
-                            <label for="subscription">Received free expert advice, nutrition guidance and free content.</label>
-                            <label><input class="" type="button" name="marketing" value="Yes"></label>
-                            <label><input class="" type="button" name="marketing" value="No"></label>
-
+                            <label for="subscription">Marketing Preferences</label>
+                            <p>Receive free expert advice, nutrition guidance and free content.</p>
+                            <div class="radio-field">
+                                <input class="radio" type="radio" id="" name="marketing" value="Yes" checked>
+                                <label for="Yes">Yes</label>
+                                <input class="radio" type="radio" id="" name="marketing" value="No">
+                                <label for="No">No</label>
+                            </div>
 
                         </fieldset>
 

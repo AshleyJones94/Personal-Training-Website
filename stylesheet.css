@@ -580,28 +580,44 @@ body {
 
     #form-container {
         background-color: rgba(255, 255, 255, 1);
+        width: auto;
     }
 
     form {
-        width: 500px;
-        padding: 0 30px;
+        width: auto;
+        padding: 0;
+    }
+
+    .grid-field {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+        width: auto;
+        max-width: 100%;
+    }
+
+    .flex-field {
+        display: inline-flex;
+        flex-direction: column;
     }
 
     fieldset {
         display: flex;
-        align-items: center;
+        flex-direction: column;
         border: none;
-        width: 100%;
-        gap: 10px;
-        padding: 10px;
+        width: auto;
+        padding: 5px 0;
+        margin-bottom: 10px;
+        box-sizing: border-box;
     }
 
-    label {
-        font-size: 1rem;
-        font-weight: 500;
+    label, fieldset h4 {
+        display: inline-block;
+        font-size: 1.1rem;
+        font-weight: 700;
         letter-spacing: 0em;
         font-family: "Nunito Sans", sans-serif;
-        margin-bottom: 10px;
+        margin-bottom: 5px;
     }
 
     label span {
@@ -615,15 +631,23 @@ body {
         border-radius: 5px;
     }
 
+    .radio-field {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        width: auto;
+        border-radius: 5px;
+        border: 1px solid black;
+    }
+
     select {
-        width: 300px;
+        width: 25%;
         padding: 8px 8px;
         border: 1px solid rgba(180, 180, 180, 1);
         border-radius: 5px;
     }
 
     textarea {
-        width: 300px;
+        width: auto;
         padding: 8px 8px;
         border: 1px solid rgba(180, 180, 180, 1);
         border-radius: 5px;
