@@ -61,7 +61,7 @@ body {
     h2 {font-size: 3rem;font-weight: 900;line-height: 1rem;font-family: "Nunito Sans", sans-serif; margin-bottom: 30px;}
     h3 {font-size: 2rem;font-weight:700;line-height: 1.2em;font-family: "Nunito Sans", sans-serif; margin-bottom: 10px;}
     h4 {font-size: 1rem;font-weight: 800;letter-spacing: 0.1em;font-family: "Nunito Sans", sans-serif; margin-bottom: 30px;}
-    p {font-size: 1.1rem;font-weight: 300;letter-spacing: 0em;font-family: "Nunito Sans", sans-serif; margin-bottom: 20px;}
+    p {font-size: 1.1rem;font-weight: 300;letter-spacing: 0em;font-family: "Nunito Sans", sans-serif; margin-bottom: 0px;}
 
 
 
@@ -114,7 +114,7 @@ body {
         font-weight: 200;
         letter-spacing: 0;
         font-family: "Nunito Sans", sans-serif;
-        color: rgba(220, 220, 220, 1)
+        color: rgba(220, 220, 220, 1);
     }
 
     .search-bar-icon {
@@ -193,6 +193,10 @@ body {
         color: rgba(255, 255, 255, 1);
         text-align: start;
         margin-bottom: 10px;
+    }
+
+    .hero-text-container p {
+        margin-bottom: 20px;
     }
 
 
@@ -274,8 +278,12 @@ body {
     .about-text-container {
         display: flex;
         flex-direction: column;
-        padding-right: 30px;
-        margin-right: 30px;
+        padding: 0 30px;
+
+    }
+
+    .about-text-container p {
+        margin-bottom: 20px;
     }
 
 
@@ -296,6 +304,10 @@ body {
     .core-services-text-container {
         display: flex;
         flex-direction: column;
+    }
+
+    .core-services-text-container p {
+        margin-bottom: 20px;
     }
 
     .core-services-container h4, .core-services-container h2, .core-services-container p {
@@ -483,8 +495,15 @@ body {
         width: auto;
         padding: 10px 50px;
         text-align: center;
+        background-color: rgba(255, 255, 255, 1);
         box-shadow: 0px 0px 10px rgba(180, 180, 180, 1);
         border-radius: 10px;
+    }
+
+    .accordion-icon {
+        height: 50px;
+        width: 50px;
+        fill: rgba(227, 3, 32, 1);
     }
 
 /* FAQ Section */
@@ -494,8 +513,8 @@ body {
     }
 
     .faq-container {
-        display: grid;
-        grid-template-columns: 40% auto;
+        display: flex;
+        flex-direction: column;
         gap: 10px;
         width: auto;
         max-width: 100%;
@@ -505,6 +524,27 @@ body {
     .faq-container h2 {
         display: inline;
         color: rgba(255, 255, 255, 1);
+    }
+
+    .q-and-a {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        width: auto;
+        max-width: 100%;
+        padding: 20px 20px;
+        text-align: start;
+        background-color: rgba(255, 255, 255, 1);
+        box-shadow: 0px 0px 10px rgba(180, 180, 180, 1);
+        border-radius: 10px;
+    }
+
+    .question {
+        color: rgba(0, 0, 0, 1);
+    }
+
+    .answer {
+        color: rgba(0, 0, 0, 1);
     }
 
 /* Contact Form Section */
