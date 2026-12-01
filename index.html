@@ -309,13 +309,49 @@
             <div class="faq-container">
 
                 <h2>FAQ</h2>
-                
-                <div class="q-and-a">
-                    <p class="question"><strong>Q: How do I get started with personal training or online coaching?</strong></p>
+
+                <button class="accordion">Q: How do I get started with personal training or online coaching?</button>
+                <div class="panel">
                     <p class="answer">A: To get started, simply reach out to me via the contact form or email. We'll schedule a consultation to discuss your goals and create a personalized plan for you.</p>
                 </div>
 
+                <button class="accordion">Q: How much does it cost?</button>
+                <div class="panel">
+                    <p class="answer">A: To get started, simply reach out to me via the contact form or email. We'll schedule a consultation to discuss your goals and create a personalized plan for you.</p>
+                </div>
+
+                <button class="accordion">Q: Will I need a gym membership?</button>
+                <div class="panel">
+                    <p class="answer">A: Yes, you will need a gym membership at Oak Tree Leisure Centre in Mansfield.</p>
+                </div>
+
             </div>
+
+                        <script>
+                var acc = document.getElementsByClassName("accordion");
+                var i;
+
+                for (i = 0; i < acc.length; i++) {
+                    acc[i].addEventListener("click", function() {
+
+                        // Check if the clicked accordion is already open
+                        var panel = this.nextElementSibling;
+                        var isOpen = panel.style.display === "block";
+
+                        // Close all accordion items
+                        for (var j = 0; j < acc.length; j++) {
+                            acc[j].classList.remove("active");
+                            acc[j].nextElementSibling.style.display = "none";
+                        }
+
+                        // Open the clicked item if it was previously closed
+                        if (!isOpen) {
+                            this.classList.add("active");
+                            panel.style.display = "block";
+                        }
+                    });
+                }
+            </script>
 
         </section>
 
