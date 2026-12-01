@@ -303,57 +303,70 @@
         </div>
      </section>
 
-    <!-- FAQ Section -->
-        <section id="faq-section">
+<!-- FAQ Section -->
+    <section id="faq-section">
 
-            <div class="faq-container">
+        <div class="faq-container">
 
-                <h2>FAQ</h2>
+            <div class="faq-column">
+                <div class="faq-column-text">
+                    <h4>FAQ</h4>
+                    <h2>Frequently Asked Questions</h2>
+                    <p>Answers to common questions about my personal training and online coaching services.</p>
+                    <button class="btn btn-red"><a>Still have a question?</a><svg class="faq-btn-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M115.9 448.9C83.3 408.6 64 358.4 64 304C64 171.5 178.6 64 320 64C461.4 64 576 171.5 576 304C576 436.5 461.4 544 320 544C283.5 544 248.8 536.8 217.4 524L101 573.9C97.3 575.5 93.5 576 89.5 576C75.4 576 64 564.6 64 550.5C64 546.2 65.1 542 67.1 538.3L115.9 448.9zM153.2 418.7C165.4 433.8 167.3 454.8 158 471.9L140 505L198.5 479.9C210.3 474.8 223.7 474.7 235.6 479.6C261.3 490.1 289.8 496 319.9 496C437.7 496 527.9 407.2 527.9 304C527.9 200.8 437.8 112 320 112C202.2 112 112 200.8 112 304C112 346.8 127.1 386.4 153.2 418.7z"/></svg></button>
+                </div>
+            </div>
 
-                <button class="accordion">Q: How do I get started with personal training or online coaching?</button>
+
+            <div class="faq-column">
+
+                <button class="accordion">How do I get started with personal training or online coaching?</button>
                 <div class="panel">
-                    <p class="answer">A: To get started, simply reach out to me via the contact form or email. We'll schedule a consultation to discuss your goals and create a personalized plan for you.</p>
+                    <p>To get started, simply reach out to me via the contact form or email. We'll schedule a consultation to discuss your goals and create a personalized plan for you.</p>
                 </div>
 
-                <button class="accordion">Q: How much does it cost?</button>
+                <button class="accordion">How much does it cost?</button>
                 <div class="panel">
-                    <p class="answer">A: To get started, simply reach out to me via the contact form or email. We'll schedule a consultation to discuss your goals and create a personalized plan for you.</p>
+                    <p>To get started, simply reach out to me via the contact form or email. We'll schedule a consultation to discuss your goals and create a personalized plan for you.</p>
                 </div>
 
-                <button class="accordion">Q: Will I need a gym membership?</button>
+                <button class="accordion">Will I need a gym membership?</button>
                 <div class="panel">
-                    <p class="answer">A: Yes, you will need a gym membership at Oak Tree Leisure Centre in Mansfield.</p>
+                    <p>Yes, you will need a gym membership at Oak Tree Leisure Centre in Mansfield.</p>
                 </div>
 
             </div>
+        
 
-                        <script>
-                var acc = document.getElementsByClassName("accordion");
-                var i;
+        </div>
 
-                for (i = 0; i < acc.length; i++) {
-                    acc[i].addEventListener("click", function() {
+        <script>
+            var acc = document.getElementsByClassName("accordion");
+            var i;
 
-                        // Check if the clicked accordion is already open
-                        var panel = this.nextElementSibling;
-                        var isOpen = panel.style.display === "block";
+            for (i = 0; i < acc.length; i++) {
+                acc[i].addEventListener("click", function() {
 
-                        // Close all accordion items
-                        for (var j = 0; j < acc.length; j++) {
-                            acc[j].classList.remove("active");
-                            acc[j].nextElementSibling.style.display = "none";
-                        }
+                    // Check if the clicked accordion is already open
+                    var panel = this.nextElementSibling;
+                    var isOpen = panel.style.display === "block";
 
-                        // Open the clicked item if it was previously closed
-                        if (!isOpen) {
-                            this.classList.add("active");
-                            panel.style.display = "block";
-                        }
-                    });
-                }
-            </script>
+                    // Close all accordion items
+                    for (var j = 0; j < acc.length; j++) {
+                        acc[j].classList.remove("active");
+                        acc[j].nextElementSibling.style.display = "none";
+                    }
 
-        </section>
+                    // Open the clicked item if it was previously closed
+                    if (!isOpen) {
+                        this.classList.add("active");
+                        panel.style.display = "block";
+                    }
+                });
+            }
+        </script>
+
+    </section>
 
     <!-- Contact Form Section -->
         <section id="contact-section">
